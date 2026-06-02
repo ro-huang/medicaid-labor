@@ -1,0 +1,1464 @@
+%!PS-Adobe-3.0 EPSF-3.0
+%%Creator: poppler pdftops version: 26.04.0 (http://poppler.freedesktop.org). PDF Creator: R
+%%LanguageLevel: 2
+%%DocumentSuppliedResources: (atend)
+%%BoundingBox: 0 0 432 288
+%%HiResBoundingBox: 0 0 432 288
+%%DocumentSuppliedResources: (atend)
+%%EndComments
+%%BeginProlog
+%%BeginResource: procset xpdf 3.00 0
+%%Copyright: Copyright 1996-2011, 2022 Glyph & Cog, LLC
+/xpdf 75 dict def xpdf begin
+% PDF special state
+/pdfDictSize 15 def
+/pdfSetup {
+  /setpagedevice where {
+    pop 2 dict begin
+      /Policies 1 dict dup begin /PageSize 6 def end def
+      { /Duplex true def } if
+    currentdict end setpagedevice
+  } {
+    pop
+  } ifelse
+} def
+/pdfSetupPaper {
+  % Change paper size, but only if different from previous paper size otherwise
+  % duplex fails. PLRM specifies a tolerance of 5 pts when matching paper size
+  % so we use the same when checking if the size changes.
+  /setpagedevice where {
+    pop currentpagedevice
+    /PageSize known {
+      2 copy
+      currentpagedevice /PageSize get aload pop
+      exch 4 1 roll
+      sub abs 5 gt
+      3 1 roll
+      sub abs 5 gt
+      or
+    } {
+      true
+    } ifelse
+    {
+      2 array astore
+      2 dict begin
+        /PageSize exch def
+        /ImagingBBox null def
+      currentdict end
+      setpagedevice
+    } {
+      pop pop
+    } ifelse
+  } {
+    pop
+  } ifelse
+} def
+/pdfStartPage {
+  pdfDictSize dict begin
+  /pdfFillCS [] def
+  /pdfFillXform {} def
+  /pdfStrokeCS [] def
+  /pdfStrokeXform {} def
+  /pdfFill [0] def
+  /pdfStroke [0] def
+  /pdfFillOP false def
+  /pdfStrokeOP false def
+  /pdfLastFill false def
+  /pdfLastStroke false def
+  /pdfTextMat [1 0 0 1 0 0] def
+  /pdfFontSize 0 def
+  /pdfCharSpacing 0 def
+  /pdfTextRender 0 def
+  /pdfPatternCS false def
+  /pdfTextRise 0 def
+  /pdfWordSpacing 0 def
+  /pdfHorizScaling 1 def
+  /pdfTextClipPath [] def
+} def
+/pdfEndPage { end } def
+% PDF color state
+/cs { /pdfFillXform exch def dup /pdfFillCS exch def
+      setcolorspace } def
+/CS { /pdfStrokeXform exch def dup /pdfStrokeCS exch def
+      setcolorspace } def
+/sc { pdfLastFill not { pdfFillCS setcolorspace } if
+      dup /pdfFill exch def aload pop pdfFillXform setcolor
+     /pdfLastFill true def /pdfLastStroke false def } def
+/SC { pdfLastStroke not { pdfStrokeCS setcolorspace } if
+      dup /pdfStroke exch def aload pop pdfStrokeXform setcolor
+     /pdfLastStroke true def /pdfLastFill false def } def
+/op { /pdfFillOP exch def
+      pdfLastFill { pdfFillOP setoverprint } if } def
+/OP { /pdfStrokeOP exch def
+      pdfLastStroke { pdfStrokeOP setoverprint } if } def
+/fCol {
+  pdfLastFill not {
+    pdfFillCS setcolorspace
+    pdfFill aload pop pdfFillXform setcolor
+    pdfFillOP setoverprint
+    /pdfLastFill true def /pdfLastStroke false def
+  } if
+} def
+/sCol {
+  pdfLastStroke not {
+    pdfStrokeCS setcolorspace
+    pdfStroke aload pop pdfStrokeXform setcolor
+    pdfStrokeOP setoverprint
+    /pdfLastStroke true def /pdfLastFill false def
+  } if
+} def
+% build a font
+/pdfMakeFont {
+  4 3 roll findfont
+  4 2 roll matrix scale makefont
+  dup length dict begin
+    { 1 index /FID ne { def } { pop pop } ifelse } forall
+    /Encoding exch def
+    currentdict
+  end
+  definefont pop
+} def
+/pdfMakeFont16 {
+  exch findfont
+  dup length dict begin
+    { 1 index /FID ne { def } { pop pop } ifelse } forall
+    /WMode exch def
+    currentdict
+  end
+  definefont pop
+} def
+% graphics state operators
+/q { gsave pdfDictSize dict begin } def
+/Q {
+  end grestore
+  /pdfLastFill where {
+    pop
+    pdfLastFill {
+      pdfFillOP setoverprint
+    } {
+      pdfStrokeOP setoverprint
+    } ifelse
+  } if
+} def
+/cm { concat } def
+/d { setdash } def
+/i { setflat } def
+/j { setlinejoin } def
+/J { setlinecap } def
+/M { setmiterlimit } def
+/w { setlinewidth } def
+% path segment operators
+/m { moveto } def
+/l { lineto } def
+/c { curveto } def
+/re { 4 2 roll moveto 1 index 0 rlineto 0 exch rlineto
+      neg 0 rlineto closepath } def
+/h { closepath } def
+% path painting operators
+/S { sCol stroke } def
+/Sf { fCol stroke } def
+/f { fCol fill } def
+/f* { fCol eofill } def
+% clipping operators
+/W { clip newpath } def
+/W* { eoclip newpath } def
+/Ws { strokepath clip newpath } def
+% text state operators
+/Tc { /pdfCharSpacing exch def } def
+/Tf { dup /pdfFontSize exch def
+      dup pdfHorizScaling mul exch matrix scale
+      pdfTextMat matrix concatmatrix dup 4 0 put dup 5 0 put
+      exch findfont exch makefont setfont } def
+/Tr { /pdfTextRender exch def } def
+/Tp { /pdfPatternCS exch def } def
+/Ts { /pdfTextRise exch def } def
+/Tw { /pdfWordSpacing exch def } def
+/Tz { /pdfHorizScaling exch def } def
+% text positioning operators
+/Td { pdfTextMat transform moveto } def
+/Tm { /pdfTextMat exch def } def
+% text string operators
+/xyshow where {
+  pop
+  /xyshow2 {
+    dup length array
+    0 2 2 index length 1 sub {
+      2 index 1 index 2 copy get 3 1 roll 1 add get
+      pdfTextMat dtransform
+      4 2 roll 2 copy 6 5 roll put 1 add 3 1 roll dup 4 2 roll put
+    } for
+    exch pop
+    xyshow
+  } def
+}{
+  /xyshow2 {
+    currentfont /FontType get 0 eq {
+      0 2 3 index length 1 sub {
+        currentpoint 4 index 3 index 2 getinterval show moveto
+        2 copy get 2 index 3 2 roll 1 add get
+        pdfTextMat dtransform rmoveto
+      } for
+    } {
+      0 1 3 index length 1 sub {
+        currentpoint 4 index 3 index 1 getinterval show moveto
+        2 copy 2 mul get 2 index 3 2 roll 2 mul 1 add get
+        pdfTextMat dtransform rmoveto
+      } for
+    } ifelse
+    pop pop
+  } def
+} ifelse
+/cshow where {
+  pop
+  /xycp {
+    0 3 2 roll
+    {
+      pop pop currentpoint 3 2 roll
+      1 string dup 0 4 3 roll put false charpath moveto
+      2 copy get 2 index 2 index 1 add get
+      pdfTextMat dtransform rmoveto
+      2 add
+    } exch cshow
+    pop pop
+  } def
+}{
+  /xycp {
+    currentfont /FontType get 0 eq {
+      0 2 3 index length 1 sub {
+        currentpoint 4 index 3 index 2 getinterval false charpath moveto
+        2 copy get 2 index 3 2 roll 1 add get
+        pdfTextMat dtransform rmoveto
+      } for
+    } {
+      0 1 3 index length 1 sub {
+        currentpoint 4 index 3 index 1 getinterval false charpath moveto
+        2 copy 2 mul get 2 index 3 2 roll 2 mul 1 add get
+        pdfTextMat dtransform rmoveto
+      } for
+    } ifelse
+    pop pop
+  } def
+} ifelse
+/Tj {
+  fCol
+  0 pdfTextRise pdfTextMat dtransform rmoveto
+  currentpoint 4 2 roll
+  pdfTextRender 1 and 0 eq {
+    2 copy xyshow2
+  } if
+  pdfTextRender 3 and dup 1 eq exch 2 eq or {
+    3 index 3 index moveto
+    2 copy
+    currentfont /FontType get 3 eq { fCol } { sCol } ifelse
+    xycp currentpoint stroke moveto
+  } if
+  pdfTextRender 4 and 0 ne {
+    4 2 roll moveto xycp
+    /pdfTextClipPath [ pdfTextClipPath aload pop
+      {/moveto cvx}
+      {/lineto cvx}
+      {/curveto cvx}
+      {/closepath cvx}
+    pathforall ] def
+    currentpoint newpath moveto
+  } {
+    pop pop pop pop
+  } ifelse
+  0 pdfTextRise neg pdfTextMat dtransform rmoveto
+} def
+/TJm { 0.001 mul pdfFontSize mul pdfHorizScaling mul neg 0
+       pdfTextMat dtransform rmoveto } def
+/TJmV { 0.001 mul pdfFontSize mul neg 0 exch
+        pdfTextMat dtransform rmoveto } def
+/Tclip { pdfTextClipPath cvx exec clip newpath
+         /pdfTextClipPath [] def } def
+/Tclip* { pdfTextClipPath cvx exec eoclip newpath
+         /pdfTextClipPath [] def } def
+% Level 2/3 image operators
+/pdfImBuf 100 string def
+/pdfImStr {
+  2 copy exch length lt {
+    2 copy get exch 1 add exch
+  } {
+    ()
+  } ifelse
+} def
+/skipEOD {
+  { currentfile pdfImBuf readline
+    not { pop exit } if
+    (%-EOD-) eq { exit } if } loop
+} def
+/pdfIm { image skipEOD } def
+/pdfImM { fCol imagemask skipEOD } def
+/pr { 2 index 2 index 3 2 roll putinterval 4 add } def
+/pdfImClip {
+  gsave
+  0 2 4 index length 1 sub {
+    dup 4 index exch 2 copy
+    get 5 index div put
+    1 add 3 index exch 2 copy
+    get 3 index div put
+  } for
+  pop pop rectclip
+} def
+/pdfImClipEnd { grestore } def
+% shading operators
+/colordelta {
+  false 0 1 3 index length 1 sub {
+    dup 4 index exch get 3 index 3 2 roll get sub abs 0.004 gt {
+      pop true
+    } if
+  } for
+  exch pop exch pop
+} def
+/funcCol { func n array astore } def
+/funcSH {
+  dup 0 eq {
+    true
+  } {
+    dup 6 eq {
+      false
+    } {
+      4 index 4 index funcCol dup
+      6 index 4 index funcCol dup
+      3 1 roll colordelta 3 1 roll
+      5 index 5 index funcCol dup
+      3 1 roll colordelta 3 1 roll
+      6 index 8 index funcCol dup
+      3 1 roll colordelta 3 1 roll
+      colordelta or or or
+    } ifelse
+  } ifelse
+  {
+    1 add
+    4 index 3 index add 0.5 mul exch 4 index 3 index add 0.5 mul exch
+    6 index 6 index 4 index 4 index 4 index funcSH
+    2 index 6 index 6 index 4 index 4 index funcSH
+    6 index 2 index 4 index 6 index 4 index funcSH
+    5 3 roll 3 2 roll funcSH pop pop
+  } {
+    pop 3 index 2 index add 0.5 mul 3 index  2 index add 0.5 mul
+    funcCol sc
+    dup 4 index exch mat transform m
+    3 index 3 index mat transform l
+    1 index 3 index mat transform l
+    mat transform l pop pop h f*
+  } ifelse
+} def
+/axialCol {
+  dup 0 lt {
+    pop t0
+  } {
+    dup 1 gt {
+      pop t1
+    } {
+      dt mul t0 add
+    } ifelse
+  } ifelse
+  func n array astore
+} def
+/axialSH {
+  dup 0 eq {
+    true
+  } {
+    dup 8 eq {
+      false
+    } {
+      2 index axialCol 2 index axialCol colordelta
+    } ifelse
+  } ifelse
+  {
+    1 add 3 1 roll 2 copy add 0.5 mul
+    dup 4 3 roll exch 4 index axialSH
+    exch 3 2 roll axialSH
+  } {
+    pop 2 copy add 0.5 mul
+    axialCol sc
+    exch dup dx mul x0 add exch dy mul y0 add
+    3 2 roll dup dx mul x0 add exch dy mul y0 add
+    dx abs dy abs ge {
+      2 copy yMin sub dy mul dx div add yMin m
+      yMax sub dy mul dx div add yMax l
+      2 copy yMax sub dy mul dx div add yMax l
+      yMin sub dy mul dx div add yMin l
+      h f*
+    } {
+      exch 2 copy xMin sub dx mul dy div add xMin exch m
+      xMax sub dx mul dy div add xMax exch l
+      exch 2 copy xMax sub dx mul dy div add xMax exch l
+      xMin sub dx mul dy div add xMin exch l
+      h f*
+    } ifelse
+  } ifelse
+} def
+/radialCol {
+  dup t0 lt {
+    pop t0
+  } {
+    dup t1 gt {
+      pop t1
+    } if
+  } ifelse
+  func n array astore
+} def
+/radialSH {
+  dup 0 eq {
+    true
+  } {
+    dup 8 eq {
+      false
+    } {
+      2 index dt mul t0 add radialCol
+      2 index dt mul t0 add radialCol colordelta
+    } ifelse
+  } ifelse
+  {
+    1 add 3 1 roll 2 copy add 0.5 mul
+    dup 4 3 roll exch 4 index radialSH
+    exch 3 2 roll radialSH
+  } {
+    pop 2 copy add 0.5 mul dt mul t0 add
+    radialCol sc
+    encl {
+      exch dup dx mul x0 add exch dup dy mul y0 add exch dr mul r0 add
+      0 360 arc h
+      dup dx mul x0 add exch dup dy mul y0 add exch dr mul r0 add
+      360 0 arcn h f
+    } {
+      2 copy
+      dup dx mul x0 add exch dup dy mul y0 add exch dr mul r0 add
+      a1 a2 arcn
+      dup dx mul x0 add exch dup dy mul y0 add exch dr mul r0 add
+      a2 a1 arcn h
+      dup dx mul x0 add exch dup dy mul y0 add exch dr mul r0 add
+      a1 a2 arc
+      dup dx mul x0 add exch dup dy mul y0 add exch dr mul r0 add
+      a2 a1 arc h f
+    } ifelse
+  } ifelse
+} def
+end
+%%EndResource
+%%EndProlog
+%%BeginSetup
+xpdf begin
+/F10_0 /Helvetica 1 1
+[ /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
+  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
+  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
+  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
+  /space/exclam/quotedbl/numbersign/dollar/percent/ampersand/quotesingle
+  /parenleft/parenright/asterisk/plus/comma/minus/period/slash
+  /zero/one/two/three/four/five/six/seven
+  /eight/nine/colon/semicolon/less/equal/greater/question
+  /at/A/B/C/D/E/F/G
+  /H/I/J/K/L/M/N/O
+  /P/Q/R/S/T/U/V/W
+  /X/Y/Z/bracketleft/backslash/bracketright/asciicircum/underscore
+  /quoteleft/a/b/c/d/e/f/g
+  /h/i/j/k/l/m/n/o
+  /p/q/r/s/t/u/v/w
+  /x/y/z/braceleft/bar/braceright/asciitilde/bullet
+  /Euro/bullet/quotesinglbase/florin/quotedblbase/ellipsis/dagger/daggerdbl
+  /circumflex/perthousand/Scaron/guilsinglleft/OE/bullet/Zcaron/bullet
+  /dotlessi/grave/acute/circumflex/tilde/macron/breve/dotaccent
+  /dieresis/.notdef/ring/cedilla/.notdef/hungarumlaut/ogonek/caron
+  /space/exclamdown/cent/sterling/currency/yen/brokenbar/section
+  /dieresis/copyright/ordfeminine/guillemotleft/logicalnot/hyphen/registered/macron
+  /degree/plusminus/twosuperior/threesuperior/acute/mu/paragraph/periodcentered
+  /cedilla/onesuperior/ordmasculine/guillemotright/onequarter/onehalf/threequarters/questiondown
+  /Agrave/Aacute/Acircumflex/Atilde/Adieresis/Aring/AE/Ccedilla
+  /Egrave/Eacute/Ecircumflex/Edieresis/Igrave/Iacute/Icircumflex/Idieresis
+  /Eth/Ntilde/Ograve/Oacute/Ocircumflex/Otilde/Odieresis/multiply
+  /Oslash/Ugrave/Uacute/Ucircumflex/Udieresis/Yacute/Thorn/germandbls
+  /agrave/aacute/acircumflex/atilde/adieresis/aring/ae/ccedilla
+  /egrave/eacute/ecircumflex/edieresis/igrave/iacute/icircumflex/idieresis
+  /eth/ntilde/ograve/oacute/ocircumflex/otilde/odieresis/divide
+  /oslash/ugrave/uacute/ucircumflex/udieresis/yacute/thorn/ydieresis]
+pdfMakeFont
+%%EndSetup
+pdfStartPage
+%%EndPageSetup
+[] 0 d
+1 i
+0 j
+0 J
+10 M
+1 w
+/DeviceGray {} cs
+[0] sc
+/DeviceGray {} CS
+[0] SC
+false op
+false OP
+{} settransfer
+0 0 432 288 re
+W
+q
+1 J
+1 j
+q
+Q
+q
+Q
+q
+Q
+q
+0 0 432 288 re
+W
+Q
+q
+Q
+q
+43.48 71.11 383.04 195.61 re
+W
+userdict /ICCBased-6-0-1 [ /CIEBasedABC
+<<
+/DecodeABC [ { dup 0.0 lt { pop 0.0 } if dup 1.0 gt { pop 1.0 } if  [
+  0 5 10 15 20 25 30 35 40 45 
+  50 55 59 64 69 74 79 84 89 94 
+  99 104 109 114 119 124 129 134 139 144 
+  149 154 159 164 169 174 178 183 188 193 
+  198 203 208 213 219 224 229 235 240 246 
+  251 257 263 269 275 281 287 293 299 306 
+  312 318 325 332 338 345 352 359 366 373 
+  380 387 395 402 410 417 425 433 441 449 
+  457 465 473 481 489 498 506 515 524 532 
+  541 550 559 568 577 587 596 605 615 625 
+  634 644 654 664 674 684 694 705 715 725 
+  736 747 757 768 779 790 801 813 824 835 
+  847 858 870 882 894 906 918 930 942 954 
+  967 979 992 1004 1017 1030 1043 1056 1069 1083 
+  1096 1109 1123 1137 1150 1164 1178 1192 1206 1220 
+  1235 1249 1264 1278 1293 1308 1323 1338 1353 1368 
+  1383 1399 1414 1430 1446 1461 1477 1493 1509 1526 
+  1542 1558 1575 1591 1608 1625 1642 1659 1676 1693 
+  1711 1728 1745 1763 1781 1799 1817 1835 1853 1871 
+  1889 1908 1926 1945 1964 1983 2002 2021 2040 2059 
+  2079 2098 2118 2138 2158 2178 2198 2218 2238 2258 
+  2279 2299 2320 2341 2362 2383 2404 2425 2447 2468 
+  2490 2511 2533 2555 2577 2599 2621 2644 2666 2689 
+  2712 2734 2757 2780 2803 2827 2850 2873 2897 2921 
+  2944 2968 2992 3016 3041 3065 3090 3114 3139 3164 
+  3189 3214 3239 3264 3289 3315 3341 3366 3392 3418 
+  3444 3470 3497 3523 3550 3576 3603 3630 3657 3684 
+  3711 3739 3766 3794 3822 3849 3877 3905 3934 3962 
+  3990 4019 4047 4076 4105 4134 4163 4193 4222 4251 
+  4281 4311 4341 4371 4401 4431 4461 4492 4522 4553 
+  4584 4615 4646 4677 4708 4740 4771 4803 4835 4867 
+  4899 4931 4963 4995 5028 5061 5093 5126 5159 5193 
+  5226 5259 5293 5326 5360 5394 5428 5462 5496 5531 
+  5565 5600 5635 5670 5705 5740 5775 5810 5846 5882 
+  5917 5953 5989 6025 6062 6098 6135 6171 6208 6245 
+  6282 6319 6357 6394 6432 6469 6507 6545 6583 6621 
+  6660 6698 6737 6775 6814 6853 6892 6932 6971 7011 
+  7050 7090 7130 7170 7210 7250 7291 7331 7372 7413 
+  7454 7495 7536 7577 7619 7660 7702 7744 7786 7828 
+  7870 7913 7955 7998 8041 8084 8127 8170 8213 8257 
+  8300 8344 8388 8432 8476 8520 8565 8609 8654 8699 
+  8743 8789 8834 8879 8925 8970 9016 9062 9108 9154 
+  9200 9247 9293 9340 9387 9434 9481 9528 9576 9623 
+  9671 9719 9767 9815 9863 9911 9960 10008 10057 10106 
+  10155 10204 10253 10303 10353 10402 10452 10502 10552 10603 
+  10653 10704 10754 10805 10856 10907 10959 11010 11062 11113 
+  11165 11217 11269 11321 11374 11426 11479 11532 11585 11638 
+  11691 11745 11798 11852 11906 11959 12014 12068 12122 12177 
+  12231 12286 12341 12396 12452 12507 12562 12618 12674 12730 
+  12786 12842 12899 12955 13012 13069 13126 13183 13240 13297 
+  13355 13413 13470 13528 13587 13645 13703 13762 13821 13879 
+  13938 13998 14057 14116 14176 14236 14295 14356 14416 14476 
+  14536 14597 14658 14719 14780 14841 14902 14964 15026 15087 
+  15149 15211 15274 15336 15399 15461 15524 15587 15650 15713 
+  15777 15840 15904 15968 16032 16096 16161 16225 16290 16354 
+  16419 16484 16550 16615 16681 16746 16812 16878 16944 17010 
+  17077 17143 17210 17277 17344 17411 17479 17546 17614 17682 
+  17749 17818 17886 17954 18023 18091 18160 18229 18299 18368 
+  18437 18507 18577 18647 18717 18787 18857 18928 18999 19069 
+  19140 19212 19283 19354 19426 19498 19570 19642 19714 19786 
+  19859 19932 20005 20078 20151 20224 20297 20371 20445 20519 
+  20593 20667 20742 20816 20891 20966 21041 21116 21191 21267 
+  21343 21418 21494 21570 21647 21723 21800 21877 21954 22031 
+  22108 22185 22263 22340 22418 22496 22575 22653 22731 22810 
+  22889 22968 23047 23126 23206 23285 23365 23445 23525 23605 
+  23686 23766 23847 23928 24009 24090 24172 24253 24335 24417 
+  24499 24581 24663 24746 24828 24911 24994 25077 25161 25244 
+  25328 25411 25495 25579 25664 25748 25833 25917 26002 26087 
+  26173 26258 26344 26429 26515 26601 26687 26774 26860 26947 
+  27034 27121 27208 27295 27383 27471 27559 27647 27735 27823 
+  27912 28000 28089 28178 28267 28356 28446 28536 28625 28715 
+  28806 28896 28986 29077 29168 29259 29350 29441 29533 29624 
+  29716 29808 29900 29992 30085 30177 30270 30363 30456 30550 
+  30643 30737 30830 30924 31018 31113 31207 31302 31397 31492 
+  31587 31682 31777 31873 31969 32065 32161 32257 32354 32450 
+  32547 32644 32741 32839 32936 33034 33131 33229 33328 33426 
+  33524 33623 33722 33821 33920 34019 34119 34219 34318 34418 
+  34519 34619 34719 34820 34921 35022 35123 35225 35326 35428 
+  35530 35632 35734 35836 35939 36042 36145 36248 36351 36454 
+  36558 36662 36766 36870 36974 37078 37183 37288 37393 37498 
+  37603 37709 37814 37920 38026 38132 38239 38345 38452 38559 
+  38666 38773 38880 38988 39096 39204 39312 39420 39528 39637 
+  39746 39855 39964 40073 40183 40292 40402 40512 40622 40733 
+  40843 40954 41065 41176 41287 41398 41510 41622 41734 41846 
+  41958 42070 42183 42296 42409 42522 42635 42749 42862 42976 
+  43090 43204 43319 43433 43548 43663 43778 43893 44009 44124 
+  44240 44356 44472 44589 44705 44822 44939 45056 45173 45290 
+  45408 45526 45643 45762 45880 45998 46117 46236 46355 46474 
+  46593 46713 46832 46952 47072 47193 47313 47434 47554 47675 
+  47797 47918 48039 48161 48283 48405 48527 48650 48772 48895 
+  49018 49141 49264 49388 49511 49635 49759 49883 50008 50132 
+  50257 50382 50507 50632 50758 50883 51009 51135 51261 51388 
+  51514 51641 51768 51895 52022 52150 52277 52405 52533 52661 
+  52790 52918 53047 53176 53305 53434 53564 53694 53823 53953 
+  54084 54214 54345 54475 54606 54737 54869 55000 55132 55264 
+  55396 55528 55660 55793 55926 56059 56192 56325 56458 56592 
+  56726 56860 56994 57129 57263 57398 57533 57668 57804 57939 
+  58075 58211 58347 58483 58620 58756 58893 59030 59167 59305 
+  59442 59580 59718 59856 59995 60133 60272 60411 60550 60689 
+  60828 60968 61108 61248 61388 61528 61669 61810 61951 62092 
+  62233 62375 62516 62658 62800 62942 63085 63227 63370 63513 
+  63656 63800 63943 64087 64231 64375 64519 64664 64809 64954 
+  65099 65244 65389 65535 ] dup length 1 sub 3 -1 roll mul dup dup floor cvi exch ceiling cvi 3 index exch get
+  4 -1 roll 3 -1 roll get dup 3 1 roll sub 3 -1 roll dup floor cvi sub mul add 65535 div
+ } bind dup dup ]
+/MatrixABC [ 0.436066 0.222488 0.013916 0.385147 0.716873 0.097076 0.143066 0.060608 0.714096 ]
+/RangeLMN [ 0.0 0.9642 0.0 1.0000 0.0 0.8249 ]
+/BlackPoint [0.000000 0.000000 -0.000000]
+/WhitePoint [0.964200 1.000000 0.824900]
+/RenderingIntent (Perceptual)
+>>
+]
+ put
+ICCBased-6-0-1 {} CS
+[0 0 0] SC
+[0.922 0.922 0.922] SC
+0.53 w
+[] 0 d
+0 J
+1 j
+10 M
+43.48 103.33 m
+426.52 103.33 l
+S
+43.48 153.07 m
+426.52 153.07 l
+S
+43.48 202.82 m
+426.52 202.82 l
+S
+43.48 252.56 m
+426.52 252.56 l
+S
+119.41 71.11 m
+119.41 266.72 l
+S
+236.47 71.11 m
+236.47 266.72 l
+S
+353.53 71.11 m
+353.53 266.72 l
+S
+1.07 w
+[] 0 d
+43.48 78.46 m
+426.52 78.46 l
+S
+43.48 128.2 m
+426.52 128.2 l
+S
+43.48 177.95 m
+426.52 177.95 l
+S
+43.48 227.69 m
+426.52 227.69 l
+S
+60.89 71.11 m
+60.89 266.72 l
+S
+177.93 71.11 m
+177.93 266.72 l
+S
+295.01 71.11 m
+295.01 266.72 l
+S
+412.06 71.11 m
+412.06 266.72 l
+S
+[0.973 0.463 0.427] SC
+60.89 80 m
+63.77 80.54 l
+66.69 81.86 l
+69.64 82.61 l
+72.59 83.11 l
+75.47 83.94 l
+78.39 85.31 l
+81.33 85.68 l
+84.28 85.98 l
+87.2 86.65 l
+90.12 87.71 l
+93.06 87.83 l
+96.01 87.6 l
+98.9 88.76 l
+101.81 89.85 l
+104.76 90.2 l
+107.71 90.29 l
+110.6 91.09 l
+113.51 92.29 l
+116.46 92.42 l
+119.41 92 l
+122.29 92.87 l
+125.21 93.96 l
+128.16 94.33 l
+131.11 94.86 l
+134.02 95.42 l
+136.94 101.84 l
+139.89 96.51 l
+142.84 96.36 l
+145.72 97.44 l
+148.64 98.64 l
+151.59 98.54 l
+154.54 98.21 l
+157.42 98.92 l
+160.34 100.06 l
+163.29 99.42 l
+166.23 99.05 l
+169.12 99.38 l
+172.04 100.4 l
+174.98 100.74 l
+177.93 100.38 l
+180.85 100.88 l
+183.77 102.21 l
+186.71 102.62 l
+189.66 103.66 l
+192.55 104.57 l
+195.46 105.83 l
+198.41 105.93 l
+201.36 105.55 l
+204.25 106.06 l
+207.16 106.87 l
+210.11 107.09 l
+213.06 107.05 l
+215.94 107.92 l
+218.86 108.44 l
+221.81 108.87 l
+224.76 108.95 l
+227.67 109.69 l
+230.59 110.32 l
+233.54 110.62 l
+236.49 109.88 l
+239.37 110.6 l
+242.29 111.17 l
+245.24 111.22 l
+248.19 110.97 l
+251.07 111.26 l
+253.99 112.57 l
+256.94 112.75 l
+259.88 112.81 l
+262.77 113.74 l
+265.69 114.9 l
+268.63 115.3 l
+271.58 114.97 l
+274.5 115.77 l
+277.42 116.67 l
+280.36 116.93 l
+283.31 116.27 l
+286.2 117.61 l
+289.11 118.79 l
+292.06 118.8 l
+295.01 118.6 l
+297.9 119.56 l
+300.81 120.3 l
+303.76 120.6 l
+306.71 120.53 l
+309.59 121.54 l
+312.51 121.98 l
+315.46 121.32 l
+318.41 120.61 l
+321.32 121.43 l
+324.24 122.4 l
+327.19 122.17 l
+330.14 122 l
+333.02 122.36 l
+335.94 122.69 l
+338.89 122.77 l
+341.84 122.39 l
+344.72 123.13 l
+347.64 123.92 l
+350.59 123.77 l
+353.53 123.3 l
+356.42 123.84 l
+359.34 124.53 l
+362.28 124.69 l
+365.23 123.94 l
+368.15 124.44 l
+371.07 125.24 l
+374.01 125.31 l
+376.96 124.96 l
+379.85 125.2 l
+382.76 125.78 l
+385.71 125.04 l
+388.66 124.89 l
+391.55 125.05 l
+394.46 126.21 l
+397.41 125.77 l
+400.36 125.72 l
+403.24 125.78 l
+406.16 126.8 l
+409.11 126.41 l
+S
+[0 0.749 0.769] SC
+60.89 161.8 m
+63.77 164.79 l
+66.69 167.12 l
+69.64 168.01 l
+72.59 168.63 l
+75.47 170.23 l
+78.39 172.51 l
+81.33 172.94 l
+84.28 173.06 l
+87.2 175.15 l
+90.12 177.1 l
+93.06 178.28 l
+96.01 178.02 l
+98.9 179.48 l
+101.81 181.7 l
+104.76 182.06 l
+107.71 182.66 l
+110.6 184.68 l
+113.51 186.98 l
+116.46 187.23 l
+119.41 188.05 l
+122.29 190.04 l
+125.21 192.16 l
+128.16 192.91 l
+131.11 192.62 l
+134.02 194.91 l
+136.94 196.33 l
+139.89 197.19 l
+142.84 196.04 l
+145.72 197.51 l
+148.64 198.35 l
+151.59 198.28 l
+154.54 199.23 l
+157.42 200.22 l
+160.34 202.21 l
+163.29 201.9 l
+166.23 201.07 l
+169.12 202.44 l
+172.04 204.82 l
+174.98 204.45 l
+177.93 204.54 l
+180.85 205.99 l
+183.77 207.28 l
+186.71 207.77 l
+189.66 208.28 l
+192.55 210.29 l
+195.46 213.15 l
+198.41 213.52 l
+201.36 215.64 l
+204.25 217.36 l
+207.16 218.07 l
+210.11 219.21 l
+213.06 218.96 l
+215.94 219.35 l
+218.86 220.33 l
+221.81 219.6 l
+224.76 219.88 l
+227.67 221.34 l
+230.59 222.71 l
+233.54 222.23 l
+236.49 221.57 l
+239.37 222.9 l
+242.29 223.71 l
+245.24 223.52 l
+248.19 223.37 l
+251.07 224.73 l
+253.99 226.83 l
+256.94 225.76 l
+259.88 226.68 l
+262.77 227.86 l
+265.69 229.77 l
+268.63 230.29 l
+271.58 231.16 l
+274.5 232.28 l
+277.42 234.17 l
+280.36 234.8 l
+283.31 235.79 l
+286.2 237.31 l
+289.11 239.3 l
+292.06 239.06 l
+295.01 238.96 l
+297.9 240.01 l
+300.81 241.41 l
+303.76 241.4 l
+306.71 241.27 l
+309.59 242.6 l
+312.51 243.77 l
+315.46 243.16 l
+318.41 242.93 l
+321.32 243.68 l
+324.24 245.22 l
+327.19 245.15 l
+330.14 244.97 l
+333.02 245.78 l
+335.94 247.32 l
+338.89 246.94 l
+341.84 247.47 l
+344.72 248.77 l
+347.64 250 l
+350.59 249.76 l
+353.53 249.56 l
+356.42 250.28 l
+359.34 252.23 l
+362.28 251.48 l
+365.23 251.09 l
+368.15 251.97 l
+371.07 253.7 l
+374.01 253.03 l
+376.96 252.62 l
+379.85 253.35 l
+382.76 254.74 l
+385.71 254.27 l
+388.66 255.13 l
+391.55 255.44 l
+394.46 257.25 l
+397.41 256.36 l
+400.36 256.22 l
+403.24 256.14 l
+406.16 257.83 l
+409.11 256.56 l
+S
+Q
+q
+Q
+q
+Q
+q
+Q
+q
+Q
+q
+Q
+q
+Q
+q
+Q
+q
+Q
+q
+Q
+q
+Q
+q
+Q
+q
+Q
+q
+[1 0 0 1 0 0] Tm
+0 0 Td
+ICCBased-6-0-1 {} cs
+[0 0 0] sc
+[0.302 0.302 0.302] sc
+[9 0 0 9 18.54 75.23] Tm
+0 0 Td
+/F10_0 1 Tf
+(0.4M)
+[0.556
+0
+0.278
+0
+0.556
+0
+0.833
+0] Tj
+[1 0 0 1 0 0] Tm
+0 0 Td
+[9 0 0 9 18.54 124.97] Tm
+0 0 Td
+/F10_0 1 Tf
+(0.8M)
+[0.556
+0
+0.278
+0
+0.556
+0
+0.833
+0] Tj
+[1 0 0 1 0 0] Tm
+0 0 Td
+[9 0 0 9 18.54 174.72] Tm
+0 0 Td
+/F10_0 1 Tf
+(1.2M)
+[0.556
+0
+0.278
+0
+0.556
+0
+0.833
+0] Tj
+[1 0 0 1 0 0] Tm
+0 0 Td
+[9 0 0 9 18.54 224.46] Tm
+0 0 Td
+/F10_0 1 Tf
+(1.6M)
+[0.556
+0
+0.278
+0
+0.556
+0
+0.833
+0] Tj
+Q
+q
+Q
+q
+Q
+q
+Q
+q
+Q
+q
+Q
+q
+Q
+q
+Q
+q
+Q
+q
+Q
+q
+Q
+q
+Q
+q
+Q
+q
+Q
+q
+[1 0 0 1 0 0] Tm
+0 0 Td
+ICCBased-6-0-1 {} cs
+[0 0 0] sc
+[0.302 0.302 0.302] sc
+[9 0 0 9 50.88 59.71] Tm
+0 0 Td
+/F10_0 1 Tf
+(1990)
+[0.556
+0
+0.556
+0
+0.556
+0
+0.556
+0] Tj
+[1 0 0 1 0 0] Tm
+0 0 Td
+[9 0 0 9 167.93 59.71] Tm
+0 0 Td
+/F10_0 1 Tf
+(2000)
+[0.556
+0
+0.556
+0
+0.556
+0
+0.556
+0] Tj
+[1 0 0 1 0 0] Tm
+0 0 Td
+[9 0 0 9 285 59.71] Tm
+0 0 Td
+/F10_0 1 Tf
+(2010)
+[0.556
+0
+0.556
+0
+0.556
+0
+0.556
+0] Tj
+[1 0 0 1 0 0] Tm
+0 0 Td
+[9 0 0 9 402.05 59.71] Tm
+0 0 Td
+/F10_0 1 Tf
+(2020)
+[0.556
+0
+0.556
+0
+0.556
+0
+0.556
+0] Tj
+Q
+q
+Q
+q
+Q
+q
+Q
+q
+Q
+q
+Q
+q
+Q
+q
+Q
+q
+Q
+q
+[1 0 0 1 0 0] Tm
+0 0 Td
+ICCBased-6-0-1 {} cs
+[0 0 0] sc
+[0 0 0] sc
+[11 0 0 11 223.38 47.1] Tm
+0 0 Td
+/F10_0 1 Tf
+(Date)
+[0.722
+0
+0.556
+0
+0.278
+0
+0.556
+0] Tj
+Q
+q
+Q
+q
+Q
+q
+Q
+q
+Q
+q
+Q
+q
+Q
+q
+Q
+q
+Q
+q
+Q
+q
+Q
+q
+Q
+q
+Q
+q
+Q
+q
+[1 0 0 1 0 0] Tm
+0 0 Td
+ICCBased-6-0-1 {} cs
+[0 0 0] sc
+[0 0 0] sc
+[11 0 0 11 88 15.65] Tm
+0 0 Td
+/F10_0 1 Tf
+(Medicaid Expansion)
+[0.833
+0
+0.556
+0
+0.556
+0
+0.222
+0
+0.5
+0
+0.556
+0
+0.222
+0
+0.556
+0
+0.278
+0
+0.667
+0
+0.5
+0
+0.556
+0
+0.556
+0
+0.556
+0
+0.5
+0
+0.222
+0
+0.556
+0
+0.556
+0] Tj
+Q
+q
+Q
+q
+Q
+q
+Q
+q
+ICCBased-6-0-1 {} CS
+[0 0 0] SC
+[0.973 0.463 0.427] SC
+1.07 w
+[] 0 d
+0 J
+1 j
+10 M
+193.64 19.6 m
+207.46 19.6 l
+S
+Q
+q
+Q
+q
+Q
+q
+Q
+q
+ICCBased-6-0-1 {} CS
+[0 0 0] SC
+[0 0.749 0.769] SC
+1.07 w
+[] 0 d
+0 J
+1 j
+10 M
+288.41 19.6 m
+302.24 19.6 l
+S
+Q
+q
+Q
+q
+[1 0 0 1 0 0] Tm
+0 0 Td
+ICCBased-6-0-1 {} cs
+[0 0 0] sc
+[0 0 0] sc
+[9 0 0 9 214.67 16.37] Tm
+0 0 Td
+/F10_0 1 Tf
+(Ne)
+[0.722
+0
+0.556
+0] Tj
+30 TJm
+(v)
+[0.5
+0] Tj
+25 TJm
+(er Expanded)
+[0.556
+0
+0.333
+0
+0.278
+0
+0.667
+0
+0.5
+0
+0.556
+0
+0.556
+0
+0.556
+0
+0.556
+0
+0.556
+0
+0.556
+0] Tj
+Q
+q
+Q
+q
+[1 0 0 1 0 0] Tm
+0 0 Td
+ICCBased-6-0-1 {} cs
+[0 0 0] sc
+[0 0 0] sc
+[9 0 0 9 309.45 16.37] Tm
+0 0 Td
+/F10_0 1 Tf
+(Expanded in 2014)
+[0.667
+0
+0.5
+0
+0.556
+0
+0.556
+0
+0.556
+0
+0.556
+0
+0.556
+0
+0.556
+0
+0.278
+0
+0.222
+0
+0.556
+0
+0.278
+0
+0.556
+0
+0.556
+0
+0.556
+0
+0.556
+0] Tj
+Q
+q
+Q
+q
+Q
+q
+Q
+q
+Q
+q
+Q
+q
+Q
+q
+Q
+q
+Q
+q
+Q
+q
+[1 0 0 1 0 0] Tm
+0 0 Td
+ICCBased-6-0-1 {} cs
+[0 0 0] sc
+[0 0 0] sc
+[11 0 0 11 43.48 274.62] Tm
+0 0 Td
+/F10_0 1 Tf
+(Count of Nursing Healthcare W)
+[0.722
+0
+0.556
+0
+0.556
+0
+0.556
+0
+0.278
+0
+0.278
+0
+0.556
+0
+0.278
+0
+0.278
+0
+0.722
+0
+0.556
+0
+0.333
+0
+0.5
+0
+0.222
+0
+0.556
+0
+0.556
+0
+0.278
+0
+0.722
+0
+0.556
+0
+0.556
+0
+0.222
+0
+0.278
+0
+0.556
+0
+0.5
+0
+0.556
+0
+0.333
+0
+0.556
+0
+0.278
+0
+0.944
+0] Tj
+30 TJm
+(or)
+[0.556
+0
+0.333
+0] Tj
+-15 TJm
+(k)
+[0.5
+0] Tj
+20 TJm
+(ers)
+[0.556
+0
+0.333
+0
+0.5
+0] Tj
+Q
+q
+Q
+q
+Q
+q
+Q
+q
+Q
+q
+Q
+q
+Q
+Q
+userdict /ICCBased-6-0-1 undef
+showpage
+%%PageTrailer
+pdfEndPage
+%%Trailer
+end
+%%DocumentSuppliedResources:
+%%EOF
